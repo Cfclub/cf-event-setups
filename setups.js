@@ -200,7 +200,7 @@ const SETUPS = [
     name: "Mountain Chorale — Stage & Risers",
     room: "Cherokee",
     headcount: "50 chairs on risers",
-    photos: ["photos/chorale-stage.jpg", "photos/chorale-risers.jpg"],
+    photos: ["photos/chorale-risers-front.jpg", "photos/chorale-risers-side.jpg", "photos/chorale-keyboard-corner.jpg"],
     steps: [
       "Build the stage first (3 platforms, railings, dividers)",
       "4 wooden risers across the front of the stage, numbered 1–4 left to right",
