@@ -200,7 +200,7 @@ const SETUPS = [
     name: "Mountain Chorale — Stage & Risers",
     room: "Cherokee",
     headcount: "50 chairs on risers",
-    photos: ["photos/chorale-risers-front.jpg", "photos/chorale-risers-side.jpg", "photos/chorale-keyboard-corner.jpg"],
+    photos: ["photos/chorale-risers-front.jpg", "photos/chorale-risers-side.jpg", "photos/chorale-keyboard-corner.jpg", "photos/cherokee-seating-plan.jpg"],
     steps: [
       "Build the stage first (3 platforms, railings, dividers)",
       "4 wooden risers across the front of the stage, numbered 1–4 left to right",
@@ -211,6 +211,7 @@ const SETUPS = [
       "JBL speaker, mic with cable, mic stand, music stands",
       "Chairs at stage right for the orchestra; space in front for small groups",
       "Full audio setup for performance nights",
+      "Audience chairs per the seating plan (last photo): 7 rows A–G, center block straight-on, left and right wings angled in toward the stage — 125 seats",
     ],
     notes: [
       "Risers need to be up by 11:00 on the first Cherokee rehearsal day",
@@ -222,7 +223,7 @@ const SETUPS = [
     name: "Stage Build — CATS",
     room: "Cherokee",
     headcount: "24 stage sections",
-    photos: ["photos/cats-stage.jpg"],
+    photos: ["photos/cats-stage.jpg", "photos/cherokee-seating-plan.jpg"],
     steps: [
       "Stage sections are 4' × 8' platforms — 24 sections total",
       "Row 1: 4 sections parallel to the wall, pressed against it — center this row on the middle of the room before you add anything else",
@@ -233,6 +234,7 @@ const SETUPS = [
       "No railing across the back — the wall covers it",
       "Stairs on both sides of the stage (2 sets)",
       "Do a walk-around: every section hooked, every C-clamp tight, no gaps, both stair sets solid",
+      "Audience chairs per the seating plan (last photo): 7 rows A–G, center block straight-on, left and right wings angled in toward the stage — 125 seats",
     ],
     notes: [
       "The CATS railings are not the Chorale railings — look for the C-clamp",
